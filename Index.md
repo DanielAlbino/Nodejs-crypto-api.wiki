@@ -1,6 +1,6 @@
 # Index
 
-- [Node Crypto API](https://github.com/DanielAlbino/Nodejs-crypto-api/wiki/Nodejs---Crypto-API)
+- [Node Crypto API](https://github.com/DanielAlbino/Nodejs-crypto-api/wiki/Nodejs---Crypto-API#nodejs---crypto-api)
 
 - [Postgres configuration](https://github.com/DanielAlbino/Nodejs-crypto-api/wiki/Postgres-Configuration)
 
